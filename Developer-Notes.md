@@ -1,4 +1,4 @@
-* 03/27/2020: Error 2 solution
+* 03/27/2020: Error 2 solved
 * 03/25/2020 Support nested-component exportation!
 
 ## TODO
