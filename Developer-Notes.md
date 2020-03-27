@@ -1,5 +1,5 @@
 * 03/25/2020 Support nested-component exportation!
-* 03/27/2020 
+* 03/27/2020: Error 2 solution
 
 ## TODO
 * Need an elegant way to handle errors
