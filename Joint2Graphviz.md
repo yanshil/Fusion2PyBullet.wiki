@@ -1,4 +1,3 @@
-## Joint2Graphviz
 * Sometimes you need to set "Do not capture design history" before running the script.
 * Copy the content of the generated "graph.txt" and go to http://www.webgraphviz.com/
 * Example: One of the wrongly assembled mecanum wheel gives
