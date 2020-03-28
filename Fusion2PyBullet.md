@@ -26,9 +26,9 @@ This exports:
 ### Fusion Add-in
 Add this script into Fusion 360 via Tools -> Add-Ins
 
-![](./imgs/1_plugin.png)
+![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/1_plugin.png)
 
-![](./imgs/2_script.png)
+![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/2_script.png)
 
 #### Before using this script
 
@@ -64,9 +64,9 @@ Add this script into Fusion 360 via Tools -> Add-Ins
 
 2. Run the script and select storing location
    * Note: **Don't save** your file after running the scripts! DesignType will be set to "Direct Mode" and some temporary components will be created. That's not the changes you want!
-   * ![](./imgs/3_success.png)
-   * ![](./imgs/4_close.png)
-   * ![](./imgs/5_files.png)
+   * ![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/3_success.png)
+   * ![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/4_close.png)
+   * ![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/5_files.png)
    
 3. Enjoy from `python hello_bullet.py` !
 
