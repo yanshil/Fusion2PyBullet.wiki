@@ -1,4 +1,4 @@
-# Fusion2PyBullet
+# Fusion2Pybullet
 
 Developed from [@syuntoku14/fusion2urdf](https://github.com/syuntoku14/fusion2urdf). 
 
@@ -24,7 +24,6 @@ This exports:
 
 
 ### Fusion Add-in
-
 Add this script into Fusion 360 via Tools -> Add-Ins
 
 ![](./imgs/1_plugin.png)
@@ -48,28 +47,27 @@ Add this script into Fusion 360 via Tools -> Add-Ins
 
 - [x] **IMPORTANT! Set up joints properly** 
 
-  * Supplementary script: **Joint2Graphviz** will generate a txt file capable for Graphviz. Copy the content to http://www.webgraphviz.com/ to check the graph. Usually a correct model should be a DAG with 'base_link' as the root.
+	* Supplementary script: **Joint2Graphviz** will generate a txt file capable for Graphviz. Copy the content to http://www.webgraphviz.com/ to check the graph. Usually a correct model should be a DAG with 'base_link' as the root.
+	
+	* In fusion, when you hit 'J' to assemble joints, note that the exporter consider **component 1 as 'child' and component 2 as 'parent'**. For example, when you want to assemble a 4-wheel car with middle cuboid as `base_link`, you should assemble the vehicle with wheel as component 1 and 'base_link' as component 2.
 
-  * In fusion, when you hit 'J' to assemble joints, note that the exporter consider **component 1 as 'child' and component 2 as 'parent'**. For example, when you want to assemble a 4-wheel car with middle cuboid as `base_link`, you should assemble the vehicle with wheel as component 1 and 'base_link' as component 2.
-
-  * For example, you should be assemble your model to make result of `check_urdf simple_car.urdf`  like the following. i.e. BL, BR, FL, FR as component 1 and base_link as component 2 when you assemble these 4 joints.
-
-  ```
+	* For example, you should be assemble your model to make result of `check_urdf simple_car.urdf`  like the following. i.e. BL, BR, FL, FR as component 1 and base_link as component 2 when you assemble these 4 joints.
+	```
     robot name is: simple_car
-    ---------- Successfully Parsed XML ---------------
-    root Link: base_link has 4 child(ren)
-        child(1):  BL_1
-        child(2):  BR_1
-        child(3):  FL_1
-        child(4):  FR_1
-  ```
+	  ---------- Successfully Parsed XML ---------------
+	  root Link: base_link has 4 child(ren)
+	      child(1):  BL_1
+	      child(2):  BR_1
+	      child(3):  FL_1
+	      child(4):  FR_1
+	```
 
 2. Run the script and select storing location
    * Note: **Don't save** your file after running the scripts! DesignType will be set to "Direct Mode" and some temporary components will be created. That's not the changes you want!
    * ![](./imgs/3_success.png)
    * ![](./imgs/4_close.png)
    * ![](./imgs/5_files.png)
-
+   
 3. Enjoy from `python hello_bullet.py` !
 
 
