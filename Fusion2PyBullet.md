@@ -1,5 +1,3 @@
-# Fusion2Pybullet
-
 Developed from [@syuntoku14/fusion2urdf](https://github.com/syuntoku14/fusion2urdf). 
 
 ### What is this script?
