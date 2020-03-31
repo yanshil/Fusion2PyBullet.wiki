@@ -1,9 +1,7 @@
-* 03/27/2020: Error 2 fixed
+* 03/31/2020: Fix the missing exportation in Joint2Graphviz
+* 03/27/2020: Error 2 fixed (In fact looks like Error 1 is also solved when Joint2Graphviz test is passed)
 * 03/25/2020 Support nested-component exportation!
 
-## TODO
-* Need an elegant way to handle errors
-* A support script to help with finding wrong joints
 
 ## Error 2 solution
 ![](https://github.com/yanshil/Fusion2Pyblluet/blob/master/imgs/Error2.PNG)
