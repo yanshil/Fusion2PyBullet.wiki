@@ -35,7 +35,7 @@ digraph G {  "R_BotPlate1" -> "R_MiddleCylinder1"
 }
 ```
 
-Click Generate Graph and I get ![](./imgs/Error_graphviz1.png)
+Click Generate Graph and I get ![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/Error_graphviz1.png)
 
 Here I can find out 
 
@@ -149,7 +149,7 @@ digraph G {  "base_link" -> "Wheel_Motor_holder_v41" [ label = "Rigid31" ]
 }
 ```
 
-![](./imgs/Error_graphviz1.png)
+![](https://github.com/yanshil/Fusion2PyBullet/blob/master/imgs/Error_graphviz2.png)
 
 Here I can find out 
 
