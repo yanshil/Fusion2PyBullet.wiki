@@ -1,7 +1,7 @@
 Welcome to the Fusion2Pyblluet wiki!
 
 * [Fusion2PyBullet Script](https://github.com/yanshil/Fusion2PyBullet/wiki/Fusion2PyBullet)
-* [Joint2Graphviz Script](https://github.com/yanshil/Fusion2PyBullet/wiki/Joint2Graphviz)
+* [Joint2Graphviz Script](https://github.com/yanshil/Joint2Graphviz)
 
 ### Developer Notes
 
